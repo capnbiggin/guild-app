@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    "eamodio.gitlens",
+    "esbenp.prettier-vscode",
+    "rvest.vs-code-prettier-eslint",
+    "vscode-icons-team.vscode-icons",
+    "streetsidesoftware.code-spell-checker",
+    "yoavbls.pretty-ts-errors",
+    "bradlc.vscode-tailwindcss",
+    "PKief.material-icon-theme",
+    "nur.just-black",
+    "dbaeumer.vscode-eslint",
+    "vunguyentuan.vscode-postcss",
+    "ozaki.markdown-github-dark"
+  ]
+}

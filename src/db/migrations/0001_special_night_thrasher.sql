@@ -1,0 +1,1 @@
+ALTER TABLE "customers" ADD COLUMN "amount" integer NOT NULL;
